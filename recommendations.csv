@@ -1,0 +1,4 @@
+pest_crop,strategy,rank,threshold,mean_threshold,risk_level
+Grey mould - Tomato,Chemical,1,6.15676892766676,6.384276938315388,Medium
+Spider mite - Pepper,Chemical,1,7.782978357952594,8.045510298471543,Medium
+Whitefly - Cucumber,Chemical,1,10.843046896177826,11.143727362606645,High

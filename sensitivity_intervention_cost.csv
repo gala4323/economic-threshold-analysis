@@ -1,0 +1,64 @@
+common_name,crop,cost_change,strategy,threshold,pest_crop
+Grey mould,Tomato,0.7,Chemical,4.309738249366732,Grey mould - Tomato
+Grey mould,Tomato,0.7,Biological,8.57843137254902,Grey mould - Tomato
+Grey mould,Tomato,0.7,Preventive,4.984520123839009,Grey mould - Tomato
+Grey mould,Tomato,0.7999999999999999,Chemical,4.925415142133408,Grey mould - Tomato
+Grey mould,Tomato,0.7999999999999999,Biological,9.80392156862745,Grey mould - Tomato
+Grey mould,Tomato,0.7999999999999999,Preventive,5.696594427244581,Grey mould - Tomato
+Grey mould,Tomato,0.8999999999999999,Chemical,5.541092034900083,Grey mould - Tomato
+Grey mould,Tomato,0.8999999999999999,Biological,11.029411764705884,Grey mould - Tomato
+Grey mould,Tomato,0.8999999999999999,Preventive,6.408668730650153,Grey mould - Tomato
+Grey mould,Tomato,1,Chemical,6.15676892766676,Grey mould - Tomato
+Grey mould,Tomato,1,Biological,12.254901960784315,Grey mould - Tomato
+Grey mould,Tomato,1,Preventive,7.120743034055728,Grey mould - Tomato
+Grey mould,Tomato,1.1,Chemical,6.772445820433437,Grey mould - Tomato
+Grey mould,Tomato,1.1,Biological,13.480392156862745,Grey mould - Tomato
+Grey mould,Tomato,1.1,Preventive,7.832817337461301,Grey mould - Tomato
+Grey mould,Tomato,1.2,Chemical,7.388122713200112,Grey mould - Tomato
+Grey mould,Tomato,1.2,Biological,14.705882352941178,Grey mould - Tomato
+Grey mould,Tomato,1.2,Preventive,8.544891640866874,Grey mould - Tomato
+Grey mould,Tomato,1.3,Chemical,8.003799605966789,Grey mould - Tomato
+Grey mould,Tomato,1.3,Biological,15.93137254901961,Grey mould - Tomato
+Grey mould,Tomato,1.3,Preventive,9.256965944272446,Grey mould - Tomato
+Whitefly,Cucumber,0.7,Chemical,7.590132827324478,Whitefly - Cucumber
+Whitefly,Cucumber,0.7,Biological,16.025641025641026,Whitefly - Cucumber
+Whitefly,Cucumber,0.7,Preventive,8.960573476702507,Whitefly - Cucumber
+Whitefly,Cucumber,0.7999999999999999,Chemical,8.674437516942259,Whitefly - Cucumber
+Whitefly,Cucumber,0.7999999999999999,Biological,18.31501831501831,Whitefly - Cucumber
+Whitefly,Cucumber,0.7999999999999999,Preventive,10.240655401945723,Whitefly - Cucumber
+Whitefly,Cucumber,0.8999999999999999,Chemical,9.758742206560042,Whitefly - Cucumber
+Whitefly,Cucumber,0.8999999999999999,Biological,20.604395604395602,Whitefly - Cucumber
+Whitefly,Cucumber,0.8999999999999999,Preventive,11.520737327188936,Whitefly - Cucumber
+Whitefly,Cucumber,1,Chemical,10.843046896177826,Whitefly - Cucumber
+Whitefly,Cucumber,1,Biological,22.89377289377289,Whitefly - Cucumber
+Whitefly,Cucumber,1,Preventive,12.800819252432152,Whitefly - Cucumber
+Whitefly,Cucumber,1.1,Chemical,11.927351585795607,Whitefly - Cucumber
+Whitefly,Cucumber,1.1,Biological,25.183150183150182,Whitefly - Cucumber
+Whitefly,Cucumber,1.1,Preventive,14.08090117767537,Whitefly - Cucumber
+Whitefly,Cucumber,1.2,Chemical,13.011656275413392,Whitefly - Cucumber
+Whitefly,Cucumber,1.2,Biological,27.47252747252747,Whitefly - Cucumber
+Whitefly,Cucumber,1.2,Preventive,15.360983102918585,Whitefly - Cucumber
+Whitefly,Cucumber,1.3,Chemical,14.095960965031173,Whitefly - Cucumber
+Whitefly,Cucumber,1.3,Biological,29.761904761904756,Whitefly - Cucumber
+Whitefly,Cucumber,1.3,Preventive,16.6410650281618,Whitefly - Cucumber
+Spider mite,Pepper,0.7,Chemical,5.448084850566816,Spider mite - Pepper
+Spider mite,Pepper,0.7,Biological,11.780240265120133,Spider mite - Pepper
+Spider mite,Pepper,0.7,Preventive,7.317341549295773,Spider mite - Pepper
+Spider mite,Pepper,0.7999999999999999,Chemical,6.226382686362075,Spider mite - Pepper
+Spider mite,Pepper,0.7999999999999999,Biological,13.463131731565865,Spider mite - Pepper
+Spider mite,Pepper,0.7999999999999999,Preventive,8.362676056338028,Spider mite - Pepper
+Spider mite,Pepper,0.8999999999999999,Chemical,7.004680522157335,Spider mite - Pepper
+Spider mite,Pepper,0.8999999999999999,Biological,15.146023198011596,Spider mite - Pepper
+Spider mite,Pepper,0.8999999999999999,Preventive,9.40801056338028,Spider mite - Pepper
+Spider mite,Pepper,1,Chemical,7.782978357952594,Spider mite - Pepper
+Spider mite,Pepper,1,Biological,16.828914664457333,Spider mite - Pepper
+Spider mite,Pepper,1,Preventive,10.453345070422534,Spider mite - Pepper
+Spider mite,Pepper,1.1,Chemical,8.561276193747853,Spider mite - Pepper
+Spider mite,Pepper,1.1,Biological,18.511806130903068,Spider mite - Pepper
+Spider mite,Pepper,1.1,Preventive,11.49867957746479,Spider mite - Pepper
+Spider mite,Pepper,1.2,Chemical,9.339574029543114,Spider mite - Pepper
+Spider mite,Pepper,1.2,Biological,20.1946975973488,Spider mite - Pepper
+Spider mite,Pepper,1.2,Preventive,12.54401408450704,Spider mite - Pepper
+Spider mite,Pepper,1.3,Chemical,10.117871865338373,Spider mite - Pepper
+Spider mite,Pepper,1.3,Biological,21.87758906379453,Spider mite - Pepper
+Spider mite,Pepper,1.3,Preventive,13.589348591549294,Spider mite - Pepper

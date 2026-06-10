@@ -1,0 +1,10 @@
+common_name,crop,strategy,threshold,pest_crop,rank
+Grey mould,Tomato,Chemical,6.15676892766676,Grey mould - Tomato,1
+Grey mould,Tomato,Preventive,7.120743034055728,Grey mould - Tomato,2
+Grey mould,Tomato,Biological,12.254901960784315,Grey mould - Tomato,3
+Spider mite,Pepper,Chemical,7.782978357952594,Spider mite - Pepper,1
+Spider mite,Pepper,Preventive,10.453345070422534,Spider mite - Pepper,2
+Spider mite,Pepper,Biological,16.828914664457333,Spider mite - Pepper,3
+Whitefly,Cucumber,Chemical,10.843046896177826,Whitefly - Cucumber,1
+Whitefly,Cucumber,Preventive,12.800819252432152,Whitefly - Cucumber,2
+Whitefly,Cucumber,Biological,22.89377289377289,Whitefly - Cucumber,3

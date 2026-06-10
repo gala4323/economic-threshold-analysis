@@ -1,0 +1,28 @@
+common_name,crop,strategy,threshold,pest_crop,farmer_type,decision_threshold
+Grey mould,Tomato,Biological,12.254901960784315,Grey mould - Tomato,Conservative,9.803921568627452
+Grey mould,Tomato,Biological,12.254901960784315,Grey mould - Tomato,Risk-taking,14.705882352941178
+Grey mould,Tomato,Biological,12.254901960784315,Grey mould - Tomato,Standard,12.254901960784315
+Grey mould,Tomato,Chemical,6.15676892766676,Grey mould - Tomato,Conservative,4.925415142133408
+Grey mould,Tomato,Chemical,6.15676892766676,Grey mould - Tomato,Risk-taking,7.3881227132001115
+Grey mould,Tomato,Chemical,6.15676892766676,Grey mould - Tomato,Standard,6.15676892766676
+Grey mould,Tomato,Preventive,7.120743034055728,Grey mould - Tomato,Conservative,5.696594427244583
+Grey mould,Tomato,Preventive,7.120743034055728,Grey mould - Tomato,Risk-taking,8.544891640866874
+Grey mould,Tomato,Preventive,7.120743034055728,Grey mould - Tomato,Standard,7.120743034055728
+Spider mite,Pepper,Biological,16.828914664457333,Spider mite - Pepper,Conservative,13.463131731565866
+Spider mite,Pepper,Biological,16.828914664457333,Spider mite - Pepper,Risk-taking,20.1946975973488
+Spider mite,Pepper,Biological,16.828914664457333,Spider mite - Pepper,Standard,16.828914664457333
+Spider mite,Pepper,Chemical,7.782978357952594,Spider mite - Pepper,Conservative,6.226382686362076
+Spider mite,Pepper,Chemical,7.782978357952594,Spider mite - Pepper,Risk-taking,9.339574029543112
+Spider mite,Pepper,Chemical,7.782978357952594,Spider mite - Pepper,Standard,7.782978357952594
+Spider mite,Pepper,Preventive,10.453345070422534,Spider mite - Pepper,Conservative,8.362676056338028
+Spider mite,Pepper,Preventive,10.453345070422534,Spider mite - Pepper,Risk-taking,12.54401408450704
+Spider mite,Pepper,Preventive,10.453345070422534,Spider mite - Pepper,Standard,10.453345070422534
+Whitefly,Cucumber,Biological,22.89377289377289,Whitefly - Cucumber,Conservative,18.315018315018314
+Whitefly,Cucumber,Biological,22.89377289377289,Whitefly - Cucumber,Risk-taking,27.472527472527467
+Whitefly,Cucumber,Biological,22.89377289377289,Whitefly - Cucumber,Standard,22.89377289377289
+Whitefly,Cucumber,Chemical,10.843046896177826,Whitefly - Cucumber,Conservative,8.67443751694226
+Whitefly,Cucumber,Chemical,10.843046896177826,Whitefly - Cucumber,Risk-taking,13.011656275413392
+Whitefly,Cucumber,Chemical,10.843046896177826,Whitefly - Cucumber,Standard,10.843046896177826
+Whitefly,Cucumber,Preventive,12.800819252432152,Whitefly - Cucumber,Conservative,10.240655401945723
+Whitefly,Cucumber,Preventive,12.800819252432152,Whitefly - Cucumber,Risk-taking,15.360983102918581
+Whitefly,Cucumber,Preventive,12.800819252432152,Whitefly - Cucumber,Standard,12.800819252432152

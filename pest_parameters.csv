@@ -1,0 +1,4 @@
+pest_id,pest_name,common_name,crop,damage_coeff,efficacy_chemical,efficacy_biological,efficacy_preventive,cost_chemical,cost_biological,cost_preventive,crop_value_base
+P001,Botrytis cinerea,Grey mould,Tomato,0.38,0.88,0.72,0.5,175,285,115,8500
+P002,Trialeurodes vaporariorum,Whitefly,Cucumber,0.28,0.85,0.78,0.45,160,310,100,6200
+P003,Tetranychus urticae,Spider mite,Pepper,0.32,0.82,0.68,0.4,145,260,95,7100

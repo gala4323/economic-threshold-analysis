@@ -1,0 +1,28 @@
+common_name,crop,climate_scenario,strategy,threshold,pest_crop
+Grey mould,Tomato,Current conditions,Chemical,6.15676892766676,Grey mould - Tomato
+Grey mould,Tomato,Current conditions,Biological,12.254901960784315,Grey mould - Tomato
+Grey mould,Tomato,Current conditions,Preventive,7.120743034055728,Grey mould - Tomato
+Grey mould,Tomato,High pest pressure,Chemical,4.104512618444506,Grey mould - Tomato
+Grey mould,Tomato,High pest pressure,Biological,8.169934640522875,Grey mould - Tomato
+Grey mould,Tomato,High pest pressure,Preventive,4.747162022703817,Grey mould - Tomato
+Grey mould,Tomato,Moderate pest pressure,Chemical,4.925415142133408,Grey mould - Tomato
+Grey mould,Tomato,Moderate pest pressure,Biological,9.803921568627452,Grey mould - Tomato
+Grey mould,Tomato,Moderate pest pressure,Preventive,5.696594427244582,Grey mould - Tomato
+Whitefly,Cucumber,Current conditions,Chemical,10.843046896177826,Whitefly - Cucumber
+Whitefly,Cucumber,Current conditions,Biological,22.89377289377289,Whitefly - Cucumber
+Whitefly,Cucumber,Current conditions,Preventive,12.800819252432152,Whitefly - Cucumber
+Whitefly,Cucumber,High pest pressure,Chemical,7.228697930785216,Whitefly - Cucumber
+Whitefly,Cucumber,High pest pressure,Biological,15.262515262515262,Whitefly - Cucumber
+Whitefly,Cucumber,High pest pressure,Preventive,8.533879501621437,Whitefly - Cucumber
+Whitefly,Cucumber,Moderate pest pressure,Chemical,8.67443751694226,Whitefly - Cucumber
+Whitefly,Cucumber,Moderate pest pressure,Biological,18.315018315018314,Whitefly - Cucumber
+Whitefly,Cucumber,Moderate pest pressure,Preventive,10.240655401945725,Whitefly - Cucumber
+Spider mite,Pepper,Current conditions,Chemical,7.782978357952594,Spider mite - Pepper
+Spider mite,Pepper,Current conditions,Biological,16.828914664457333,Spider mite - Pepper
+Spider mite,Pepper,Current conditions,Preventive,10.453345070422534,Spider mite - Pepper
+Spider mite,Pepper,High pest pressure,Chemical,5.188652238635062,Spider mite - Pepper
+Spider mite,Pepper,High pest pressure,Biological,11.219276442971553,Spider mite - Pepper
+Spider mite,Pepper,High pest pressure,Preventive,6.968896713615023,Spider mite - Pepper
+Spider mite,Pepper,Moderate pest pressure,Chemical,6.226382686362076,Spider mite - Pepper
+Spider mite,Pepper,Moderate pest pressure,Biological,13.463131731565866,Spider mite - Pepper
+Spider mite,Pepper,Moderate pest pressure,Preventive,8.362676056338028,Spider mite - Pepper

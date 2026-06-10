@@ -1,0 +1,110 @@
+---
+title: "Economic Threshold Analysis for Pest Management"
+author: "Galavizh Azarbarzin"
+
+output: html_document
+---
+## Executive Summary
+
+This report presents an economic threshold analysis for three pest-crop systems:
+
+- Grey mould in tomato
+- Whitefly in cucumber
+- Spider mite in pepper
+
+The study compares biological, chemical, and preventive management strategies under different economic and environmental scenarios.
+
+
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig1_threshold_comparison.png")
+```
+
+
+## Crop Value Sensitivity
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig2_sensitivity_crop_value.png")
+```
+
+## Intervention Cost Sensitivity
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig3_sensitivity_intervention_cost.png")
+```
+
+## Comparison of Sensitivity Drivers
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig4_sensitivity_driver_comparison.png")
+```
+
+
+
+## Farmer Decision Scenarios
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig5_farmer_decision_scenarios.png")
+```
+
+This section shows how different farmer risk behaviours can shift the intervention threshold. Conservative farmers intervene earlier, while risk-taking farmers delay intervention.
+
+## Strategy Ranking
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig6_strategy_ranking.png")
+```
+
+The ranking analysis identifies the order in which management strategies become economically justified for each pest-crop combination. Strategies with lower economic thresholds are economically viable at lower pest infestation levels and therefore require earlier intervention.
+
+
+## Pest Pressure Scenario Analysis
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig8_climate_pest_pressure_scenarios.png")
+```
+
+Increasing pest pressure reduces the economic threshold across all pest-crop systems. Under higher pest pressure conditions, intervention becomes economically justified at lower infestation levels, highlighting the importance of timely pest monitoring and management.
+
+## Decision Matrix and Recommendations
+
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("outputs/figures/fig9_decision_matrix.png")
+```
+
+The decision matrix summarizes the economic threshold values for each pest-crop combination and management strategy. It provides a comparative framework for selecting the most economically efficient intervention strategy under different production scenarios.
+
+
+## Final Recommendations
+
+| Pest-Crop System | Recommended Strategy | Economic Threshold (%) | Mean Threshold (%) | Risk Level |
+|---|---|---:|---:|---|
+| Grey mould - Tomato | Chemical | 6.16 | 6.38 | Medium |
+| Spider mite - Pepper | Chemical | 7.78 | 8.05 | Medium |
+| Whitefly - Cucumber | Chemical | 10.84 | 11.14 | High |
+
+
+
+
+## Discussion
+
+The economic threshold analysis revealed clear differences among management strategies and pest-crop systems. Across all three systems, the chemical strategy consistently achieved the lowest economic threshold and was ranked as the most economically efficient option. Economic thresholds ranged from 6.16% for grey mould in tomato to 10.84% for whitefly in cucumber under chemical management.
+
+Preventive management ranked second in all cases, with threshold values slightly higher than chemical control but substantially lower than biological management. Biological strategies consistently produced the highest economic thresholds, indicating that intervention becomes economically justified only at higher pest infestation levels.
+
+Among the evaluated pest-crop combinations, whitefly in cucumber exhibited the highest threshold values and was classified as a high-risk system across all management strategies. Spider mite in pepper also showed relatively high thresholds and risk levels, whereas grey mould in tomato presented the lowest thresholds and generally lower risk.
+
+Sensitivity analyses demonstrated that economic thresholds decreased as crop value increased and increased as intervention costs rose. Furthermore, increased pest pressure consistently reduced economic thresholds, indicating that management actions should be implemented earlier under severe infestation conditions. These findings highlight the importance of considering both economic and biological factors when developing pest management strategies.
+
+## Conclusion
+
+This study demonstrates that economic threshold analysis can support decision-making in integrated pest management by identifying the most economically efficient intervention strategies. Chemical management consistently provided the lowest economic thresholds and ranked first across all pest-crop systems, while preventive management represented an intermediate option and biological management required higher infestation levels before intervention became economically justified.
+
+The results also showed that economic thresholds are strongly influenced by crop value, intervention cost, and pest pressure. Higher crop values and greater pest pressure reduce the threshold for intervention, whereas higher management costs increase it.
+
+Overall, whitefly in cucumber represented the highest-risk system, while grey mould in tomato showed the lowest economic thresholds and risk levels. These findings emphasize the need for adaptive pest management strategies that account for economic conditions, farmer behavior, and changing pest pressure scenarios in order to optimize intervention timing and improve economic outcomes.
+
+
+
+
+
